@@ -8,6 +8,6 @@ There are several pages to read but we recommend this order
 [Need for the Project](https://github.com/jbrackins/C-Crypts/wiki/Project-Need)  
 [Goals of the Project](https://github.com/jbrackins/C-Crypts/wiki/Project-Goals)  
 [How We Implemented the Project](https://github.com/jbrackins/C-Crypts/wiki/Implementation)  
-[QR Codes](https://github.com/jbrackins/C-Crypts/wiki/QR-Code)
-[NFC](https://github.com/jbrackins/C-Crypts/wiki/NFC)
+[QR Codes](https://github.com/jbrackins/C-Crypts/wiki/QR-Code)  
+[NFC](https://github.com/jbrackins/C-Crypts/wiki/NFC)  
 [Findings of the Project](https://github.com/jbrackins/C-Crypts/wiki/Findings)
