@@ -1,0 +1,1 @@
+Source: <http://en.wikipedia.org/wiki/QR_code>
