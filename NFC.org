@@ -1,0 +1,10 @@
+#NFC
+In the multi-factor solution we went with for this project, the second factor for authentication was NFC, or near-field-communication. An NFC card would be used as a public key.
+
+##About
+Near field communication is a set of technology that enables smartphones and other capable devices to establish  radio communication through close proximity. In Commerce, NFC devices have become a popular method of payment, where smartphones can be used to complete transactions at certain marketplaces. NFC devices can act as electronic identity documents and, because of the short range and encryption capabilities, is a more viable solution than earlier RFID systems.
+
+##Reading and Writing NFC
+The NFC implementation was done by utilizing the example code provided by google on the NFC documentation page, found at https://developer.android.com/guide/topics/connectivity/nfc/index.html. When a user taps an NFC card to the device, our app will handle what is done with the NFC card based on which fragment of the application is currently in focus.
+* On the Encrypt Page, tapping an NFC card to the device will write a public key to the NFC card.
+* On the Authenticate Page, tapping an NFC card to the device will send the public key to the device and initiate the QR code scanner. After the scan is complete, the public key from the NFC card will be used to attempt decryption of the QR code.
